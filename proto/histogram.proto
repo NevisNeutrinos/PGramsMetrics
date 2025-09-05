@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package metrics;
+
+message histogram {
+
+  // Configuration
+  int32 min_value = 1;
+  int32 max_value = 2;
+  int32 num_bins = 3;
+  double bin_width = 4;
+
+  // Data storage
+  repeated int32 bins = 5;
+  int32 below_range_count =6;
+  int32 above_range_count = 7;
+}

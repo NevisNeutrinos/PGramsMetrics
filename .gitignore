@@ -1,0 +1,49 @@
+# -------------------------
+# Build directories
+# -------------------------
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.dir/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# -------------------------
+# Generated protobuf files
+# -------------------------
+generated/cpp/*.pb.cc
+generated/cpp/*.pb.h
+generated/python/*_pb2.py
+
+# -------------------------
+# Temporary files
+# -------------------------
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# -------------------------
+# IDE / editor files
+# -------------------------
+.vscode/
+.idea/
+*.code-workspace
+*.user
+*.user.*
+*.ncb
+*.sdf
+*.opendb
+
+# -------------------------
+# OS-specific files
+# -------------------------
+.DS_Store
+Thumbs.db

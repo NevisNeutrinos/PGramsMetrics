@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package metrics;
+
+message tpc_low_bandwidth {
+  int32 num_fems = 1;
+  int32 num_charge_channels = 2;
+  int32 num_light_channels = 3;
+
+  repeated int32 charge_channel_num_samples = 4;
+}

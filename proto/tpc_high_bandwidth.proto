@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package metrics;
+
+import "histogram.proto";
+
+message tpc_high_bandwidth {
+  repeated histogram charge_histograms = 5;
+  repeated histogram light_histograms = 6;
+
+  repeated int32 channel_mean = 7;
+  repeated int32 channel_stddev = 8;
+}
