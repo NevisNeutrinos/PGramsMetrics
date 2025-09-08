@@ -1,21 +1,3 @@
-## Collect generated protobuf sources
-#file(GLOB PROTO_SRCS "${CMAKE_SOURCE_DIR}/generated/cpp/*.pb.cc")
-#
-#add_library(pgrams_metrics STATIC
-#        ${PROTO_SRCS}                     # generated protobufs
-#        ${CMAKE_CURRENT_SOURCE_DIR}/src/histogram_helper.cpp
-#)
-#
-#target_include_directories(pgrams_metrics PUBLIC
-#        ${CMAKE_CURRENT_SOURCE_DIR}/include       # helper headers
-#        ${CMAKE_SOURCE_DIR}/generated/cpp        # protobuf headers
-#)
-#
-#target_link_libraries(pgrams_metrics PUBLIC protobuf::libprotobuf-lite)
-#
-## Ensure protobufs are generated first
-#add_dependencies(pgrams_metrics generate_cpp_proto)
-
 # ---------------------------
 # List generated protobuf sources explicitly
 # ---------------------------
